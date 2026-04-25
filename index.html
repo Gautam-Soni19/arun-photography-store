@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Arun Vijayaragavan | Photography Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">ARUN <span>PHOTOGRAPHY</span></a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#store">Store</a>
+    <a href="#license">License</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-bg"></div>
+
+  <div class="hero-content">
+    <p class="tagline">Fine Art Photography Store</p>
+
+    <h1>
+      Visual Stories<br>
+      Captured With<br>
+      Purpose.
+    </h1>
+
+    <p>
+      Explore high-resolution photography by Dr. Arun Vijayaragavan, available
+      for personal prints, editorial use, commercial licensing, and custom creative work.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#store" class="btn primary">Explore Store</a>
+      <a href="#contact" class="btn secondary">Buy / Inquire</a>
+    </div>
+  </div>
+
+  <div class="photographer-card">
+    <div class="photo-ring">
+      <img src="arun.png" alt="Dr. Arun Vijayaragavan">
+    </div>
+
+    <div class="photographer-info">
+      <span>PHOTOGRAPHER</span>
+      <h3>Dr. Arun Vijayaragavan</h3>
+      <p>Fine Art • Travel • Nature • Portrait • Street</p>
+    </div>
+  </div>
+</section>
+
+<section id="collections" class="section">
+  <p class="section-label">Collections</p>
+  <h2>Browse Photography Categories</h2>
+
+  <div class="collection-grid">
+    <div class="collection-card c1"><h3>Nature</h3></div>
+    <div class="collection-card c2"><h3>Portrait</h3></div>
+    <div class="collection-card c3"><h3>Travel</h3></div>
+    <div class="collection-card c4"><h3>Street</h3></div>
+  </div>
+</section>
+
+<section id="store" class="section store-section">
+  <p class="section-label">Image Store</p>
+  <h2>Featured Images For Sale</h2>
+
+  <div class="filter-tabs">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="portrait">Portrait</button>
+    <button class="filter-btn" data-filter="travel">Travel</button>
+    <button class="filter-btn" data-filter="street">Street</button>
+  </div>
+
+  <div class="product-grid">
+
+    <div class="product-card" data-category="nature">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=95" alt="Golden Valley">
+      <div class="product-info">
+        <p class="category">Nature</p>
+        <h3>Golden Valley</h3>
+        <p class="desc">High-resolution nature photograph for digital and print use.</p>
+        <div class="price-row">
+          <span>₹999</span>
+          <button class="buy-btn" data-title="Golden Valley" data-price="999">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="portrait">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=95" alt="Classic Portrait">
+      <div class="product-info">
+        <p class="category">Portrait</p>
+        <h3>Classic Portrait</h3>
+        <p class="desc">Premium portrait image suitable for editorial and creative use.</p>
+        <div class="price-row">
+          <span>₹1499</span>
+          <button class="buy-btn" data-title="Classic Portrait" data-price="1499">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="travel">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=95" alt="Ocean Escape">
+      <div class="product-info">
+        <p class="category">Travel</p>
+        <h3>Ocean Escape</h3>
+        <p class="desc">Travel photography image for campaigns, blogs, and prints.</p>
+        <div class="price-row">
+          <span>₹1299</span>
+          <button class="buy-btn" data-title="Ocean Escape" data-price="1299">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="street">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1000&q=95" alt="Urban Frame">
+      <div class="product-info">
+        <p class="category">Street</p>
+        <h3>Urban Frame</h3>
+        <p class="desc">Street-style image with strong composition and visual mood.</p>
+        <div class="price-row">
+          <span>₹899</span>
+          <button class="buy-btn" data-title="Urban Frame" data-price="899">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="nature">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=95" alt="Forest Light">
+      <div class="product-info">
+        <p class="category">Nature</p>
+        <h3>Forest Light</h3>
+        <p class="desc">A cinematic forest photograph for premium visual usage.</p>
+        <div class="price-row">
+          <span>₹1199</span>
+          <button class="buy-btn" data-title="Forest Light" data-price="1199">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="travel">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=95" alt="Mountain Road">
+      <div class="product-info">
+        <p class="category">Travel</p>
+        <h3>Mountain Road</h3>
+        <p class="desc">Adventure-style travel image for commercial and creative use.</p>
+        <div class="price-row">
+          <span>₹1399</span>
+          <button class="buy-btn" data-title="Mountain Road" data-price="1399">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="license" class="section license-section">
+  <p class="section-label">Licensing</p>
+  <h2>Choose Usage Type</h2>
+
+  <div class="license-grid">
+    <div class="license-card">
+      <span>01</span>
+      <h3>Personal Use</h3>
+      <p>For wallpapers, personal prints, private collection, and non-commercial use.</p>
+    </div>
+
+    <div class="license-card featured">
+      <span>02</span>
+      <h3>Commercial Use</h3>
+      <p>For websites, campaigns, business pages, ads, social media, and brand use.</p>
+    </div>
+
+    <div class="license-card">
+      <span>03</span>
+      <h3>Custom Shoot</h3>
+      <p>Book Dr. Arun Vijayaragavan for portraits, events, products, or creative assignments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <p class="section-label">Contact</p>
+  <h2>Buy Images or Book a Shoot</h2>
+
+  <div class="contact-box">
+    <p>
+      For image purchases, licensing, print requests, or custom photography assignments,
+      send an inquiry directly on WhatsApp.
+    </p>
+
+    <a class="whatsapp-btn" id="whatsappBtn" target="_blank">
+      Contact on WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Dr. Arun Vijayaragavan. All Rights Reserved.</p>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
